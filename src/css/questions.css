@@ -1,0 +1,13 @@
+.questionDesign{
+    margin-top: 200px;
+    margin-left: 300px;
+    margin-right: 400px;
+}
+
+.qtitle{
+    color: rgb(26, 118, 183);
+}
+
+.qbutton{
+    margin-right: 10px;
+}
